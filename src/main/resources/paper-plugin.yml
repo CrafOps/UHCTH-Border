@@ -1,0 +1,7 @@
+name: UHCTH-Border
+version: '${version}'
+
+main: net.ppekkungz.UHCTHBorder
+api-version: '26.1.2'
+description: Battle Royale random moving border for UHC
+load: POSTWORLD

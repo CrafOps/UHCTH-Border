@@ -1,0 +1,62 @@
+# =============================================
+#   UHCTH Border - Battle Royale Config
+# =============================================
+
+world: world
+
+start-center:
+  x: 0
+  z: 0
+
+final-center:
+  x: 200
+  z: 500
+
+# ====== Phase Configuration ======
+# border-size   = ขนาด border (diameter) บล็อก
+# duration-sec  = ระยะเวลา phase นี้ก่อนเข้า phase ถัดไป (วินาที)
+# shrink-speed  = วินาทีที่ใช้หด border (smooth)
+# random-radius = รัศมีสุ่มย้ายจุดศูนย์กลาง (บล็อก)
+# warn-sec      = แจ้งเตือนก่อนย้ายกี่วินาที
+
+phases:
+  - border-size: 3000
+    duration-sec: 300
+    shrink-speed: 60
+    random-radius: 500
+    warn-sec: 30
+
+  - border-size: 1500
+    duration-sec: 240
+    shrink-speed: 60
+    random-radius: 300
+    warn-sec: 30
+
+  - border-size: 800
+    duration-sec: 180
+    shrink-speed: 50
+    random-radius: 200
+    warn-sec: 20
+
+  - border-size: 400
+    duration-sec: 120
+    shrink-speed: 40
+    random-radius: 100
+    warn-sec: 15
+
+  - border-size: 150
+    duration-sec: 90
+    shrink-speed: 30
+    random-radius: 50
+    warn-sec: 10
+
+  # Phase สุดท้าย: ล็อคที่ final-center
+  - border-size: 50
+    duration-sec: 0
+    shrink-speed: 60
+    random-radius: 0
+    warn-sec: 10
+
+# ====== Damage ======
+damage-per-second: 0.5
+damage-buffer: 5.0
